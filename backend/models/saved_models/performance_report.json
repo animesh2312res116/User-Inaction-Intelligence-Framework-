@@ -1,0 +1,37 @@
+{
+  "timestamp": "2026-04-26T10:12:35.947322",
+  "models": {
+    "inaction_classifier": {
+      "type": "gradient_boosting",
+      "features": 14,
+      "feature_list": [
+        "session_duration",
+        "avg_step_time",
+        "time_variance",
+        "max_time_gap",
+        "backtrack_count",
+        "hesitation_count",
+        "max_step_reached",
+        "avg_scroll",
+        "engagement",
+        "drop_risk",
+        "was_stalled",
+        "progress_rate",
+        "hesitation_ratio",
+        "efficiency_score"
+      ]
+    },
+    "explanation_model": {
+      "type": "random_forest",
+      "classes": [
+        "cognitive_overload",
+        "confusion",
+        "low_intent",
+        "technical_glitch",
+        "trust_issue",
+        "ui_friction"
+      ],
+      "features": 11
+    }
+  }
+}

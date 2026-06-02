@@ -1,0 +1,18 @@
+.sidebar { width: 240px; min-height: 100vh; background: var(--bg-secondary); border-right: 1px solid var(--border); display: flex; flex-direction: column; flex-shrink: 0; position: sticky; top: 0; height: 100vh; overflow-y: auto; }
+.logo { display: flex; align-items: center; gap: 12px; padding: 24px 20px 20px; border-bottom: 1px solid var(--border); }
+.logoIcon { color: var(--accent-blue); flex-shrink: 0; }
+.logoTitle { font-size: 15px; font-weight: 700; color: var(--text-primary); line-height: 1.2; }
+.logoSub { font-size: 11px; color: var(--text-muted); margin-top: 2px; }
+.nav { flex: 1; padding: 16px 12px; display: flex; flex-direction: column; gap: 2px; }
+.navSection { font-size: 10px; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px; padding: 8px 8px 6px; margin-bottom: 4px; }
+.navItem { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: var(--radius-sm); color: var(--text-secondary); font-size: 14px; font-weight: 500; transition: background 0.15s, color 0.15s; text-decoration: none; }
+.navItem:hover { background: var(--bg-card); color: var(--text-primary); }
+.navItem.active { background: rgba(79,142,247,0.12); color: var(--accent-blue); }
+.navIcon { display: flex; align-items: center; flex-shrink: 0; }
+.navLabel { flex: 1; }
+.chevron { opacity: 0; transition: opacity 0.15s; }
+.navItem:hover .chevron, .navItem.active .chevron { opacity: 1; }
+.footer { padding: 16px 20px; border-top: 1px solid var(--border); }
+.footerBadge { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--text-muted); }
+.dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent-green); flex-shrink: 0; animation: pulse 2s infinite; }
+@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }

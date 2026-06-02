@@ -1,0 +1,13 @@
+.content { padding: 28px 32px; display: flex; flex-direction: column; gap: 24px; }
+.kpiGrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+.chartsGrid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; }
+.tooltip { background: var(--bg-card); border: 1px solid var(--border-light); border-radius: var(--radius-sm); padding: 10px 14px; font-size: 13px; color: var(--text-primary); }
+.tooltipLabel { color: var(--text-secondary); margin-bottom: 6px; font-size: 12px; }
+.error { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; min-height: 300px; color: var(--accent-red); font-size: 14px; }
+.retryBtn { display: flex; align-items: center; gap: 6px; padding: 8px 16px; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-sm); color: var(--text-primary); font-size: 13px; cursor: pointer; }
+.noveltyBanner { display: flex; align-items: center; gap: 16px; background: linear-gradient(135deg, rgba(79,142,247,0.1), rgba(139,92,246,0.1)); border: 1px solid rgba(79,142,247,0.25); border-radius: var(--radius); padding: 20px 24px; }
+.noveltyIcon { font-size: 28px; flex-shrink: 0; }
+.noveltyTitle { font-size: 12px; font-weight: 600; color: var(--accent-blue); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 4px; }
+.noveltyText { font-size: 15px; font-weight: 500; color: var(--text-primary); font-style: italic; }
+@media (max-width: 1100px) { .chartsGrid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 768px) { .content { padding: 16px; } .chartsGrid { grid-template-columns: 1fr; } .kpiGrid { grid-template-columns: 1fr 1fr; } }

@@ -1,0 +1,21 @@
+.content { padding: 28px 32px; display: flex; flex-direction: column; gap: 20px; }
+.back { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: var(--text-secondary); background: none; border: none; padding: 0; cursor: pointer; transition: color 0.15s; }
+.back:hover { color: var(--text-primary); }
+.topGrid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; }
+.gaugeWrap { position: relative; }
+.gaugeCenter { position: absolute; bottom: 10px; left: 50%; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.gaugeValue { font-size: 28px; font-weight: 700; line-height: 1; }
+.infoList { display: flex; flex-direction: column; gap: 14px; }
+.infoRow { display: flex; align-items: center; gap: 10px; font-size: 14px; color: var(--text-secondary); }
+.infoLabel { flex: 1; color: var(--text-secondary); }
+.infoValue { font-weight: 500; color: var(--text-primary); font-family: monospace; font-size: 13px; }
+.tableWrap { overflow-x: auto; }
+.table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.table th { text-align: left; padding: 10px 14px; font-size: 11px; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; border-bottom: 1px solid var(--border); }
+.table td { padding: 12px 14px; border-bottom: 1px solid var(--border); color: var(--text-primary); }
+.mono { font-family: monospace; font-size: 13px; color: var(--accent-blue); }
+.muted { color: var(--text-secondary); font-size: 13px; }
+.yes { color: var(--accent-green); font-weight: 600; }
+.no  { color: var(--accent-red);   font-weight: 600; }
+@media (max-width: 1000px) { .topGrid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) { .content { padding: 16px; } .topGrid { grid-template-columns: 1fr; } }
